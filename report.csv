@@ -1,0 +1,9 @@
+part_name,nominal_mm,tolerance_mm,measured_mm,deviation_mm,status
+M8 Bolt,8.0,0.05,8.03,0.03,PASS
+Bracket Width,45.0,0.2,45.31,0.31,FAIL
+Drive Shaft,25.0,0.02,25.01,0.01,PASS
+Bearing Bore,32.0,0.03,31.95,-0.05,FAIL
+Mounting Plate Thickness,6.0,0.1,6.04,0.04,PASS
+Spacer Length,12.5,0.05,12.58,0.08,FAIL
+Gear Hub Diameter,40.0,0.04,40.02,0.02,PASS
+Pin Diameter,5.0,0.01,5.0,0.0,PASS

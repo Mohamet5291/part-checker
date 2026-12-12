@@ -1,0 +1,11 @@
+part_name,nominal_mm,tolerance_mm,measured_mm
+M8 Bolt,8.00,0.05,8.03
+Bracket Width,45.00,0.20,45.31
+Drive Shaft,25.00,0.02,25.01
+Bearing Bore,32.00,0.03,31.95
+Mounting Plate Thickness,6.00,0.10,6.04
+Spacer Length,12.50,0.05,12.58
+Gear Hub Diameter,40.00,0.04,40.02
+Pin Diameter,5.00,0.01,5.00
+Flange Hole,10.00,0.08,
+Cover Plate,150.00,0.50,150.4x
